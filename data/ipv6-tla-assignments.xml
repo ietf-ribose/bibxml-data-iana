@@ -1,8 +1,0 @@
-<reference anchor="ipv6-tla-assignments" target="https://www.iana.org/assignments/ipv6-tla-assignments">
-  <front>
-    <title>IPv6 Top Level Aggregation Identifier Assignments</title>
-    <author>
-      <organization abbrev="IANA">Internet Assigned Numbers Authority</organization>
-    </author>
-  </front>
-</reference>

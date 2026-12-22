@@ -1,8 +1,0 @@
-<reference anchor="suit" target="https://www.iana.org/assignments/suit">
-  <front>
-    <title>Software Update for the Internet of Things (SUIT)</title>
-    <author>
-      <organization abbrev="IANA">Internet Assigned Numbers Authority</organization>
-    </author>
-  </front>
-</reference>
